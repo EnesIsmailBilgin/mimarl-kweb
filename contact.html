@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bize Ulaşın | ArcVision</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Üst Menü -->
+    <header class="navbar">
+        <div class="logo">ArcVision</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="index.html#about">Hakkımızda</a></li>
+                <li><a href="index.html#features">Özellikler</a></li>
+                <li><a href="contact.html" style="color: var(--accent-color);">Bize Ulaşın</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="themeToggle" class="theme-toggle-btn"><i class="fas fa-moon"></i></button>
+            <button class="contact-btn" id="randevuBtn">Randevu Al</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- İletişim ve Harita Bölümü -->
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Bize Ulaşın</h2>
+                    <p>Yeni projenizi konuşmak veya ofisimizde bir kahve içmek için bizimle iletişime geçin.</p>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Piri Reis Üniversitesi, Postane Mah. Eflatun Sk. No:8,
+                            Tuzla / İstanbul</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:+905551234567">+90 555 123 45 67</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:iletisim@arcvision.com">iletisim@arcvision.com</a></li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/archdaily/" target="_blank" title="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" title="Twitter / X"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3019.593499567477!2d29.28781967550372!3d40.81492573130904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cadc2ae95bbf6b%3A0x169aa10c942c2a31!2sPiri%20Reis%20%C3%9Cniversitesi!5e0!3m2!1str!2str!4v1777823484314!5m2!1str!2str"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- İNTERAKTİF RANDEVU FORMU (MODAL) -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Randevu Oluştur</h2>
+            <p>Size en uygun zamanı seçin, projenizi konuşalım.</p>
+            <form id="appointmentForm">
+                <input type="text" id="apptName" placeholder="Adınız Soyadınız" required>
+                <input type="email" id="apptEmail" placeholder="E-posta Adresiniz" required>
+                <input type="date" id="apptDate" required>
+                <select id="apptSubject" required>
+                    <option value="" disabled selected>Görüşme Konusu</option>
+                    <option value="Yeni Proje Tasarımı">Yeni Proje Tasarımı</option>
+                    <option value="Mimari Danışmanlık">Mimari Danışmanlık</option>
+                    <option value="Diğer">Diğer</option>
+                </select>
+                <textarea id="apptMessage" rows="3" placeholder="Mesajınız (Opsiyonel)"></textarea>
+                <button type="submit" class="submit-btn">Randevuyu Onayla</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- AI Chatbot Trigger & Window -->
+    <div class="chatbot-trigger" id="chatbotTrigger" title="AI Asistan ile Konuş">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <span>ArcVision AI</span>
+            <i class="fas fa-times close-chatbot" id="closeChatbot"></i>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chat-bubble bot">Merhaba! Size nasıl yardımcı olabilirim? Aşağıdaki konulardan birini
+                seçebilirsiniz.</div>
+        </div>
+        <div class="chatbot-faqs" id="chatbotFaqs">
+            <button class="faq-btn"
+                data-answer="Randevu almak için sağ üst köşedeki 'Randevu Al' butonunu kullanabilirsiniz. Formu doldurduktan sonra ekibimiz sizinle iletişime geçecektir.">Nasıl
+                randevu alabilirim?</button>
+            <button class="faq-btn"
+                data-answer="Modern mimari projeler, iç mekan tasarımı ve 3D görselleştirme (render) hizmetleri sunuyoruz.">Hangi
+                hizmetleri sunuyorsunuz?</button>
+            <button class="faq-btn"
+                data-answer="Fiyatlandırma, projenin büyüklüğüne ve detaylarına göre değişiklik gösterir. Detaylı bilgi için bizimle iletişime geçebilirsiniz.">Fiyatlandırma
+                nasıl oluyor?</button>
+        </div>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <p>&copy; 2026 ArcVision Mimarlık. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

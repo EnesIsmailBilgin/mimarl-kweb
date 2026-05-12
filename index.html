@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArcVision | Modern Mimari & YZ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Üst Menü -->
+    <header class="navbar">
+        <div class="logo">ArcVision</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="index.html#about">Hakkımızda</a></li>
+                <li><a href="index.html#features">Özellikler</a></li>
+                <li><a href="contact.html">Bize Ulaşın</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <button id="themeToggle" class="theme-toggle-btn"><i class="fas fa-moon"></i></button>
+            <button class="contact-btn" id="randevuBtn">Randevu Al</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Karşılama Ekranı -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Geleceğin Mimarisini Tasarlayın</h1>
+                <p>Yapay zeka destekli 3D modelleme ve modern mimari çözümleriyle projelerinizi hayata geçirin.</p>
+                <div class="hero-buttons">
+                    <button class="cta-btn" id="heroRandevuBtn">Projemi Başlat / Randevu Al</button>
+                    <a href="#projects" class="cta-btn secondary-btn"
+                        style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Projeleri
+                        İncele</a>
+                </div>
+            </div>
+            <div class="hero-3d-model">
+                <div class="cube-container">
+                    <div class="cube">
+                        <div class="face front"><img
+                                src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&w=500"
+                                alt="Modern Tasarım 1"></div>
+                        <div class="face back"><img
+                                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=500"
+                                alt="Modern Tasarım 2"></div>
+                        <div class="face right"><img
+                                src="https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=500"
+                                alt="Modern Tasarım 3"></div>
+                        <div class="face left"><img
+                                src="https://images.unsplash.com/photo-1431576901776-e539bd916ba2?q=80&w=500"
+                                alt="Modern Tasarım 4"></div>
+                        <div class="face top"><img
+                                src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=500"
+                                alt="Modern Tasarım 5"></div>
+                        <div class="face bottom"><img
+                                src="https://images.unsplash.com/photo-1428366890462-dd4baecf492b?q=80&w=500"
+                                alt="Modern Tasarım 6"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hakkımızda Bölümü -->
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>Hakkımızda & Vizyonumuz</h2>
+                <p>ArcVision olarak, geleceğin mimarisini inşa etme vizyonuyla yola çıktık. Estetik ve fonksiyonelliği
+                    harmanlayan modern tasarımlarımızla sadece binalar değil, yaşam alanları yaratıyoruz.</p>
+                <p>Amacımız, çevreye duyarlı, yenilikçi teknolojiler (YZ destekli modelleme gibi) kullanarak
+                    müşterilerimizin hayallerini somutlaştırmaktır. Yeniliklere öncülük ediyor ve her projede kalite
+                    standartlarını bir üst seviyeye taşıyoruz.</p>
+                <button class="cta-btn" id="moreInfoBtn" style="margin-top: 15px;">Daha Fazla Bilgi</button>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000"
+                    alt="Ofis İçi Görünüm">
+            </div>
+        </section>
+
+        <!-- Özellikler -->
+        <section id="features" class="features-section">
+            <h2>Neler Sunuyoruz?</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <i class="fas fa-robot card-icon"></i>
+                    <h3>Yapay Zeka Asistanı</h3>
+                    <p>Tasarımlarınız için anlık optimizasyon ve materyal önerileri alın.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-cube card-icon"></i>
+                    <h3>3D Simülasyon</h3>
+                    <p>Gerçek zamanlı render motoru ile projelerinizin içinde gezinin.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-th-large card-icon"></i>
+                    <h3>Grid Tabanlı Blog</h3>
+                    <p>Sektörel gelişmeleri modern ve estetik bir arayüzde takip edin.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-leaf card-icon"></i>
+                    <h3>Sürdürülebilir Mimari</h3>
+                    <p>Çevre dostu malzemeler ve enerji verimliliği odaklı modern tasarımlar.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-vr-cardboard card-icon"></i>
+                    <h3>VR Müşteri Deneyimi</h3>
+                    <p>Tasarımlarınızı daha inşa edilmeden sanal gerçeklik gözlükleriyle gezin.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-pencil-ruler card-icon"></i>
+                    <h3>Detaylı İç Mimari</h3>
+                    <p>A'dan Z'ye mobilya, ışıklandırma ve doku planlamasıyla eksiksiz iç mekanlar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projelerimiz (Kayan Bant) -->
+        <section id="projects" class="projects-section">
+            <h2>Önceki Projelerimiz</h2>
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=500" alt="Modern Ev">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=500" alt="Lüks Villa">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=500"
+                        alt="Şehir İçi Mimari">
+                    <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=500" alt="Ahşap Ev">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=500"
+                        alt="Minimalist Yapı">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=500"
+                        alt="Geleceğin Mimarisi">
+
+                    <!-- Tekrarlanan kısımlar (Kesintisiz döngü için) -->
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=500" alt="Modern Ev">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=500" alt="Lüks Villa">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=500"
+                        alt="Şehir İçi Mimari">
+                    <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=500" alt="Ahşap Ev">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=500"
+                        alt="Minimalist Yapı">
+                    <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=500"
+                        alt="Geleceğin Mimarisi">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- AI Chatbot Trigger & Window -->
+    <div class="chatbot-trigger" id="chatbotTrigger" title="AI Asistan ile Konuş">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <span>ArcVision AI</span>
+            <i class="fas fa-times close-chatbot" id="closeChatbot"></i>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chat-bubble bot">Merhaba! Size nasıl yardımcı olabilirim? Aşağıdaki konulardan birini
+                seçebilirsiniz.</div>
+        </div>
+        <div class="chatbot-faqs" id="chatbotFaqs">
+            <button class="faq-btn"
+                data-answer="Randevu almak için sağ üst köşedeki 'Randevu Al' butonunu kullanabilirsiniz. Formu doldurduktan sonra ekibimiz sizinle iletişime geçecektir.">Nasıl
+                randevu alabilirim?</button>
+            <button class="faq-btn"
+                data-answer="Modern mimari projeler, iç mekan tasarımı ve 3D görselleştirme (render) hizmetleri sunuyoruz.">Hangi
+                hizmetleri sunuyorsunuz?</button>
+            <button class="faq-btn"
+                data-answer="Fiyatlandırma, projenin büyüklüğüne ve detaylarına göre değişiklik gösterir. Detaylı bilgi için bizimle iletişime geçebilirsiniz.">Fiyatlandırma
+                nasıl oluyor?</button>
+        </div>
+    </div>
+
+    <!-- İNTERAKTİF RANDEVU FORMU (MODAL) -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Randevu Oluştur</h2>
+            <p>Size en uygun zamanı seçin, projenizi konuşalım.</p>
+            <form id="appointmentForm">
+                <input type="text" id="apptName" placeholder="Adınız Soyadınız" required>
+                <input type="email" id="apptEmail" placeholder="E-posta Adresiniz" required>
+                <input type="date" id="apptDate" required>
+                <select id="apptSubject" required>
+                    <option value="" disabled selected>Görüşme Konusu</option>
+                    <option value="Yeni Proje Tasarımı">Yeni Proje Tasarımı</option>
+                    <option value="Mimari Danışmanlık">Mimari Danışmanlık</option>
+                    <option value="Diğer">Diğer</option>
+                </select>
+                <textarea id="apptMessage" rows="3" placeholder="Mesajınız (Opsiyonel)"></textarea>
+                <button type="submit" class="submit-btn">Randevuyu Onayla</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- VİZYON DETAY MODALI (AÇILIR PENCERE) -->
+    <div id="visionModal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <span class="close-btn vision-close-btn">&times;</span>
+            <h2>Mimari Vizyonumuz</h2>
+            <div style="margin-top: 15px; line-height: 1.8; color: var(--text-dark);">
+                <p><strong>Geleceği Şekillendiriyoruz:</strong> ArcVision olarak tasarım felsefemizin temelinde yatan en
+                    büyük güç, doğa ile teknolojinin kusursuz entegrasyonudur. Her yapının sadece bir barınak değil, bir
+                    yaşam ekosistemi olduğuna inanıyoruz.</p>
+                <br>
+                <p><strong>Teknoloji ve Estetik:</strong> Geliştirdiğimiz projelerde Yapay Zeka (AI) ve Sanal Gerçeklik
+                    (VR) entegrasyonlarını kullanarak, müşterilerimize henüz temeller atılmadan içinde yaşayacakları
+                    deneyimi sunuyoruz.</p>
+                <br>
+                <p>Siz de bu vizyonun bir parçası olmak ve yaşam alanlarınızı yeniden tanımlamak için bizimle iletişime
+                    geçebilir, projelerimize göz atarak mimarinin geleceğine tanık olabilirsiniz.</p>
+            </div>
+            <button class="submit-btn" style="width: 100%; margin-top: 20px;"
+                onclick="document.getElementById('visionModal').style.display='none'; document.getElementById('appointmentModal').style.display='flex';">Hemen
+                Randevu Al</button>
+        </div>
+    </div>
+
+    <!-- Alt Bilgi -->
+    <footer>
+        <p>&copy; 2026 ArcVision Mimarlık. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
